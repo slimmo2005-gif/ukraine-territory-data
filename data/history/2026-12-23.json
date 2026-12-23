@@ -1,13 +1,13 @@
 {
   "date": "2026-12-23",
   "source": "deepstate",
-  "total_russian_controlled_km2": 115939.74,
-  "total_ukrainian_controlled_km2": 486253.22,
-  "total_disputed_km2": 1564.04,
+  "total_russian_controlled_km2": 115945.11,
+  "total_ukrainian_controlled_km2": 486248.89,
+  "total_disputed_km2": 1563,
   "total_area_km2": 603757,
-  "russian_change_km2": -1113.32,
-  "ukrainian_change_km2": 1113.32,
-  "disputed_change_km2": 0,
+  "russian_change_km2": -1107.95,
+  "ukrainian_change_km2": 1108.99,
+  "disputed_change_km2": -1.04,
   "oblasts": [
     {
       "oblast": "donetsk",
@@ -41,13 +41,13 @@
     },
     {
       "oblast": "zaporizhzhia",
-      "russian_controlled_km2": 20505.57,
-      "ukrainian_controlled_km2": 6377.51,
-      "disputed_controlled_km2": 296.92,
+      "russian_controlled_km2": 20510.94,
+      "ukrainian_controlled_km2": 6373.18,
+      "disputed_controlled_km2": 295.88,
       "total_area_km2": 27180,
-      "russian_change_km2": 0,
-      "ukrainian_change_km2": 0,
-      "disputed_change_km2": 0
+      "russian_change_km2": 5.369999999998981,
+      "ukrainian_change_km2": -4.329999999999927,
+      "disputed_change_km2": -1.0400000000000205
     },
     {
       "oblast": "kherson",
@@ -260,5 +260,5 @@
       "disputed_change_km2": 0
     }
   ],
-  "last_updated": "2026-12-23T00:10:20.823Z"
+  "last_updated": "2026-12-23T23:57:08.939Z"
 }
